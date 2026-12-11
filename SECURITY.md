@@ -1,0 +1,1 @@
+Do not commit credentials, production logs, databases or session files. Keep the dashboard on loopback unless deployed behind TLS and hardened authentication. Report vulnerabilities privately to the repository maintainer. Advanced reference modules must not be executed against production.

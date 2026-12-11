@@ -1,0 +1,9 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - '127.0.0.1:8080:8080'
+    environment:
+      VALMIS_PASSWORD: ${VALMIS_PASSWORD:?Set a strong password}
+    volumes:
+      - ./runtime:/app/runtime:ro

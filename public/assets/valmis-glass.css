@@ -1,0 +1,184 @@
+/* Valmis Glass — isolated visual layer, no backend changes */
+:root{color-scheme:dark;--vg-bg:#070c19;--vg-panel:rgba(17,31,57,.66);--vg-border:rgba(77,200,245,.23);--vg-cyan:#20e4f6;--vg-purple:#a67bff;--vg-text:#eef5ff;--vg-muted:#a8b9d1}html{scroll-behavior:smooth}body{background:radial-gradient(ellipse 65% 40% at 85% 6%,rgba(106,52,208,.20),transparent 75%),radial-gradient(ellipse 65% 35% at 0% 25%,rgba(0,187,228,.13),transparent 70%),var(--vg-bg);color:var(--vg-text);font-family:Inter,'Plus Jakarta Sans',system-ui,sans-serif;min-height:100vh}body:before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:linear-gradient(rgba(85,151,215,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(85,151,215,.08) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,#000,transparent 75%);z-index:-1}a{color:#7feeff}a:hover{color:#fff}.wrap{max-width:1240px}.top{position:sticky;top:0;z-index:30;background:rgba(7,12,25,.79);border-bottom:1px solid rgba(102,178,255,.18);backdrop-filter:blur(18px)}.nav{min-height:82px}.brand{color:#f5f8ff;font-size:19px;letter-spacing:-.04em}.brand span{color:var(--vg-cyan)!important}.links a{color:#c1cee4;transition:color .2s}.links a:hover,.links a:focus-visible{color:var(--vg-cyan)}.langs{color:#7f8ca5}.langs a{font-size:13px}.hero{position:relative;padding:105px 0 92px;isolation:isolate}.hero:before{content:'';position:absolute;right:1%;top:6%;width:min(36vw,390px);aspect-ratio:1;border:2px solid rgba(34,219,255,.45);border-radius:35% 35% 47% 47%;transform:rotate(45deg);box-shadow:0 0 60px rgba(17,213,245,.16),inset 0 0 60px rgba(136,73,255,.13);pointer-events:none;z-index:-1}.hero:after{content:'✧';position:absolute;right:12%;top:23%;font-size:clamp(110px,17vw,230px);color:#40e5ff;text-shadow:0 0 30px #06b8e8,0 0 85px #7d4aff;opacity:.65;pointer-events:none;z-index:-1}.hero h1{max-width:850px;font-size:clamp(42px,5.8vw,78px);line-height:1.08;letter-spacing:-.055em;text-wrap:balance}.hero h1::first-line{color:#fff}.hero .lead{max-width:700px}.eyebrow{color:var(--vg-cyan);letter-spacing:.14em}.lead,.muted{color:var(--vg-muted)}h1,h2,h3{color:#f3f7ff}h2{letter-spacing:-.035em}.section{padding:55px 0}.grid{gap:22px}.card,.entry,.panel,.item{background:linear-gradient(145deg,rgba(20,43,74,.76),rgba(18,22,52,.66));border:1px solid var(--vg-border);box-shadow:0 15px 50px rgba(0,0,0,.19),inset 0 1px rgba(255,255,255,.035);border-radius:18px;backdrop-filter:blur(14px)}.card{padding:28px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:rgba(32,228,246,.6)}.card.dark{background:linear-gradient(135deg,rgba(15,65,88,.8),rgba(45,21,92,.75))}.card p,.card.dark p{color:#b8c8dc}.card h2{font-size:23px}.btn{background:linear-gradient(105deg,#13dbe9,#6788ff);color:#061322;font-weight:800;border:1px solid rgba(107,239,255,.5);box-shadow:0 8px 28px rgba(15,209,255,.17);padding:13px 23px;border-radius:11px;transition:transform .2s,filter .2s}.btn:hover{color:#061322;transform:translateY(-2px);filter:brightness(1.1);text-decoration:none}.tag{background:rgba(32,228,246,.12);border:1px solid rgba(32,228,246,.25);color:#8cefff}.timeline{border-left-color:#29577a}.entry{padding:25px;margin:0 0 22px}.entry:before{background:var(--vg-cyan);left:-33px}.form input,.form textarea,.form select,input,textarea,select{background:#101e34;color:#eaf4ff;border:1px solid #38516c;border-radius:9px}.form input:focus,.form textarea:focus,.form select:focus{outline:2px solid var(--vg-cyan);outline-offset:1px}.alert{background:rgba(16,145,202,.2);color:#d9f5ff;border:1px solid #277b99}table{color:#e5f0ff}td,th{border-color:#34465d}footer{background:rgba(4,9,20,.6);border-color:#263750;color:#91a6bf}footer a{color:#8cefff}.project-card-media{background:#101e34}.project-hero-image{border-color:var(--vg-border)}.project-secondary{background:rgba(92,70,162,.24);color:#e2d8ff;border-color:#8e70e8}.project-secondary:hover{color:white}.vg-kicker{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(32,228,246,.3);background:rgba(32,228,246,.08);padding:8px 14px;border-radius:30px;font-size:12px;font-weight:700;color:#98f4ff;letter-spacing:.08em}.vg-kicker:before{content:'';width:7px;height:7px;background:#2af6c8;border-radius:50%;box-shadow:0 0 12px #2af6c8}.vg-hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:27px}.vg-ghost{display:inline-flex;align-items:center;padding:13px 23px;border:1px solid #8366db;border-radius:11px;background:rgba(72,45,127,.2);color:#eee8ff;font-weight:700}.vg-ghost:hover{background:rgba(72,45,127,.4);text-decoration:none}.vg-section-head{text-align:center;margin:5px 0 28px}.vg-section-head p{color:#a5b8d3}.vg-feature-icon{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:14px;background:rgba(18,211,245,.12);color:#33e7ff;font-size:23px;margin-bottom:18px}.vg-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-14px}.vg-metric{border:1px solid var(--vg-border);border-radius:14px;background:rgba(19,37,66,.66);padding:20px}.vg-metric strong{display:block;color:white;font-size:19px}.vg-metric span{font-size:13px;color:#a5b8d3}.vg-home .hero{padding-bottom:80px}.vg-home .hero .lead{font-size:19px}.vg-home .section.grid{padding-top:25px}.vg-spotlight{padding:35px;margin:35px 0;border-radius:20px;border:1px solid rgba(145,106,255,.4);background:linear-gradient(120deg,rgba(14,50,77,.75),rgba(51,28,93,.65))}.vg-spotlight h2{margin:0 0 10px}.vg-spotlight p{color:#b8c8dc}.vg-spotlight .btn{margin-top:12px}.vg-admin .card{max-width:760px}.vg-admin .section{min-height:65vh}.vg-admin .form{margin-top:20px}.vg-admin button,.vg-admin input[type=submit]{cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid #28e9ff;outline-offset:3px}@media(max-width:850px){.hero:before{opacity:.22}.hero:after{opacity:.2}.nav{padding:14px 0}.links{gap:11px}.links a{font-size:12px}.vg-metrics{grid-template-columns:1fr 1fr}}@media(max-width:600px){.wrap{padding:0 18px}.hero{padding:58px 0 48px}.hero h1{font-size:clamp(37px,10vw,54px)}.vg-metrics{grid-template-columns:1fr}.vg-hero-actions{flex-direction:column;align-items:stretch}.vg-hero-actions a{text-align:center}.card{padding:20px}.section{padding:30px 0}.links{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}.links a{white-space:nowrap}.vg-spotlight{padding:24px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Public Threat Intelligence component */
+.vg-threat{margin:64px 0;padding:30px;border:1px solid rgba(96,165,250,.26);border-radius:26px;background:linear-gradient(145deg,rgba(20,35,63,.86),rgba(9,15,33,.91));box-shadow:0 18px 70px #0005;position:relative;overflow:hidden}.vg-threat h2{margin:8px 0 12px}.vg-threat p{color:#b8c9dd}.vg-threat-head{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.vg-threat-filter{background:#111e35;color:#d7faff;border:1px solid #39526c;border-radius:10px;padding:10px}.vg-threat-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.vg-threat-stat{background:#ffffff0b;border:1px solid #ffffff22;border-radius:14px;padding:16px}.vg-threat-stat span{display:block;color:#aebfd7;font-size:.85rem}.vg-threat-stat strong{font-size:clamp(1.3rem,3vw,2rem);color:#50e5ff}.vg-threat-stat:nth-child(2) strong{color:#bd9aff}.vg-threat-map{height:390px;background:#0a1425;border:1px solid #344660;border-radius:16px;overflow:hidden}.vg-threat .leaflet-container{background:#0a1425}.vg-threat .leaflet-popup-content-wrapper,.vg-threat .leaflet-popup-tip{background:#16263c;color:#e8f5ff}.vg-threat-status{min-height:24px;font-size:.85rem;margin-top:12px}.vg-threat-foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-top:12px}.vg-threat-foot small{color:#aebfd7;max-width:650px}.vg-threat-foot a{color:#65e5ff}@media(max-width:640px){.vg-threat{padding:16px;margin:35px 0}.vg-threat-map{height:310px}.vg-threat-stats{gap:6px}.vg-threat-stat{padding:10px}}
+
+/* Premium dark threat intelligence panel */
+.vg-threat-premium{background:radial-gradient(ellipse at 70% 30%,rgba(67,23,116,.17),transparent 48%),linear-gradient(130deg,#050c1e,#07142a 55%,#090b20);border-color:rgba(30,174,247,.42);box-shadow:0 22px 80px #0009}
+.vg-threat-premium .vg-threat-head{margin-bottom:22px}.vg-threat-premium h2{color:#f2f8ff;font-size:clamp(1.45rem,2.4vw,2.2rem)}.vg-threat-live{font-size:.76rem;letter-spacing:.06em;color:#b9d5e8;white-space:nowrap}.vg-live-dot{display:inline-block;width:8px;height:8px;background:#00e4ad;border-radius:50%;box-shadow:0 0 13px #00e4ad;margin-right:7px}
+.vg-threat-dashboard{display:grid;grid-template-columns:minmax(160px,.83fr) minmax(0,2.7fr) minmax(175px,1fr);gap:12px;align-items:stretch}.vg-threat-sidebar{display:grid;grid-template-rows:repeat(3,1fr);gap:12px}.vg-threat-premium .vg-threat-stat,.vg-threat-insights{background:linear-gradient(135deg,rgba(12,35,66,.82),rgba(10,15,37,.83));border:1px solid #19406b;border-radius:14px;padding:16px;min-width:0}.vg-threat-premium .vg-threat-stat strong{display:block;color:#00dff5;font-size:clamp(1.25rem,2vw,2rem);overflow-wrap:anywhere}.vg-threat-premium .vg-threat-stat:nth-child(2) strong{color:#f34bcf}.vg-threat-premium .vg-threat-stat small{color:#91a9c5}.vg-threat-map-panel{position:relative;min-width:0;border:1px solid #183e68;border-radius:14px;overflow:hidden;background:#030917}.vg-threat-premium .vg-threat-map{height:440px;border:0;border-radius:0;background:#030917}.vg-threat-premium .leaflet-container{background:#030917}.vg-threat-premium .leaflet-control-zoom a{background:#07152a;color:#8ae8ff;border-color:#22446a}.vg-threat-premium .leaflet-control-attribution{background:#061025bb;color:#a9b9cc}.vg-threat-map-legend{position:absolute;bottom:25px;left:16px;z-index:500;display:flex;gap:15px;padding:7px 10px;background:#030b1bc9;border:1px solid #244265;border-radius:8px;color:#d8e6ff;font-size:.73rem}.vg-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.vg-cyan{background:#00d9f5;box-shadow:0 0 9px #00d9f5}.vg-magenta{background:#fa38c8;box-shadow:0 0 9px #fa38c8}.vg-threat-point{filter:drop-shadow(0 0 4px currentColor)}.vg-threat-insights{display:flex;flex-direction:column;gap:12px}.vg-period-label{color:#acc6de;font-size:.8rem}.vg-threat-premium .vg-threat-filter{width:100%;background:#091b32;color:#e2f7ff}.vg-threat-top h3{font-size:.93rem;margin:8px 0 15px;color:#f1f6ff}.vg-threat-top ol{padding:0;margin:0;list-style:none;display:grid;gap:12px}.vg-threat-top li{display:grid;grid-template-columns:minmax(0,1fr) minmax(20px,1fr) auto;gap:6px;align-items:center;font-size:.72rem;color:#d2e5f7}.vg-rank-bar{height:5px;background:#18304c;border-radius:9px;overflow:hidden}.vg-rank-bar i{display:block;height:100%;background:linear-gradient(90deg,#00d9f5,#8d55fa);border-radius:9px}.vg-threat-top li b{font-weight:500;color:#c3d5eb}.vg-threat-info{font-size:.73rem;line-height:1.5;color:#93abc9;margin-top:auto;border-top:1px solid #244265;padding-top:12px}
+@media(max-width:1000px){.vg-threat-dashboard{grid-template-columns:1fr 2.5fr}.vg-threat-insights{grid-column:1/-1}.vg-threat-top ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.vg-threat-dashboard{display:flex;flex-direction:column}.vg-threat-sidebar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto}.vg-threat-premium .vg-threat-stat{padding:9px}.vg-threat-premium .vg-threat-stat strong{font-size:1.15rem}.vg-threat-premium .vg-threat-stat span,.vg-threat-premium .vg-threat-stat small{font-size:.7rem}.vg-threat-premium .vg-threat-map{height:340px}.vg-threat-insights{padding:12px}.vg-threat-top ol{grid-template-columns:1fr}}
+
+/* Local-first geographic base */
+.vg-threat-map,.vg-threat-map.leaflet-container{background:radial-gradient(ellipse at 48% 42%,#091a38 0%,#050b1e 70%,#030713 100%)!important}
+.vg-threat-map .leaflet-control-zoom a{background:#07182d!important;color:#32dfff!important;border-color:#264a74!important}
+.vg-threat-map .leaflet-popup-content-wrapper,.vg-threat-map .leaflet-popup-tip{background:#0a1a31;color:#e9f6ff;border:1px solid #244c78}
+.vg-threat-point{filter:drop-shadow(0 0 5px currentColor)}
+
+/* Cyber Premium refinement: local crisp vector hero and atmospheric background */
+body{background-color:#050916;background-image:radial-gradient(ellipse 48% 38% at 95% 18%,rgba(113,41,190,.20),transparent 80%),radial-gradient(ellipse 50% 45% at 4% 40%,rgba(0,157,220,.12),transparent 80%),linear-gradient(130deg,#040914,#080e23 55%,#100b25)}
+body:before{z-index:0;opacity:.33;mask-image:linear-gradient(to bottom,#000 0%,transparent 90%)}
+body>*{position:relative}
+.vg-home .hero{position:relative;isolation:isolate;min-height:510px}
+.vg-home .hero:before{content:'';position:absolute;right:0;top:2%;width:min(39vw,490px);aspect-ratio:1;background:url('/assets/valmis-cyber-shield.svg') center/contain no-repeat;border:0;border-radius:0;transform:none;box-shadow:none;opacity:1;z-index:-1;filter:drop-shadow(0 0 24px rgba(17,204,255,.25))}
+.vg-home .hero:after{display:none}
+.vg-threat-premium{background:radial-gradient(ellipse at 70% 20%,rgba(77,27,128,.20),transparent 60%),linear-gradient(130deg,#040b1c,#08152d 60%,#080a20)}
+.vg-threat-map .leaflet-pane.leaflet-overlay-pane{z-index:400}
+.vg-threat-map .leaflet-pane.leaflet-threat-events-pane{z-index:650!important}
+.vg-threat-map .leaflet-threat-events-pane .vg-threat-point{filter:drop-shadow(0 0 7px currentColor)}
+.vg-admin .form input:not([type=hidden]){background:#091a30!important;color:#e9f6ff!important;border:1px solid #33557b!important;accent-color:#00d9f5}
+.vg-admin .form input:focus{outline:2px solid #00d9f5}
+@media(max-width:850px){.vg-home .hero:before{width:min(52vw,390px);opacity:.25;right:0;top:5%}}
+@media(max-width:550px){.vg-home .hero:before{width:75vw;top:0;opacity:.14}}
+
+/* Softer portfolio hero and locally hosted cybersecurity atmosphere */
+body.vg-site{background:#050c1b url('/assets/valmis-cyber-atmosphere.svg') center top / cover fixed no-repeat!important}
+body.vg-site:before{background-image:linear-gradient(90deg,rgba(3,9,23,.18),rgba(3,9,23,.04))!important;opacity:1!important;z-index:0!important;mask-image:none!important}
+.vg-home .hero h1{font-size:clamp(2rem,3.6vw,3.35rem)!important;line-height:1.16;letter-spacing:-.035em;max-width:680px;text-wrap:balance}
+.vg-home .hero .lead{max-width:620px;line-height:1.7}
+.vg-home .hero{min-height:480px}
+@media(max-width:850px){body.vg-site{background-attachment:scroll!important}.vg-home .hero{min-height:unset}.vg-home .hero h1{max-width:100%}}
+
+/* Acces a la veille Equinoxe Intelligence */
+.vg-veille-link{color:#68eaff!important}
+.vg-veille-link:hover{text-shadow:0 0 12px rgba(0,229,255,.5)}
+.vg-veille-cta{display:inline-flex;align-items:center;margin:12px 0 0 16px;color:#77e9ff;font-weight:600;text-decoration:none}
+.vg-veille-cta:hover{text-decoration:underline}
+@media(max-width:700px){.vg-veille-cta{margin-left:0;display:flex}}
+
+/* Veille: same visual weight as other navigation links */
+.links a.vg-veille-link{color:#c1cee4!important;text-shadow:none!important}
+.links a.vg-veille-link:hover,.links a.vg-veille-link:focus-visible{color:var(--vg-cyan)!important}
+
+
+/* VALMIS_PORTFOLIO_ENABLED */
+.portfolio-brand-name{
+ display:block;font-size:.72rem;font-weight:500;
+ letter-spacing:.04em;color:#a8b9d1
+}
+.portfolio-identity{
+ font-size:clamp(1.8rem,4vw,3rem);
+ font-weight:800;color:#eef5ff;
+ letter-spacing:-.04em;margin:20px 0 5px
+}
+.portfolio-links,.portfolio-meta{
+ display:flex;flex-wrap:wrap;gap:10px;
+ margin:18px 0;align-items:center
+}
+.portfolio-status,.portfolio-report{
+ display:inline-flex;align-items:center;
+ padding:5px 11px;border-radius:20px;
+ font-size:.78rem;border:1px solid #53677d;
+ color:#c8d6e8;background:#15263c
+}
+.status-completed{
+ color:#62e8b3;border-color:#237d60
+}
+.status-in_progress{
+ color:#7ee6ff;border-color:#297ba3
+}
+.status-maintained{
+ color:#c5a6ff;border-color:#7958ba
+}
+.status-planned{
+ color:#f4d18c;border-color:#93743c
+}
+.portfolio-filters{
+ display:flex;align-items:end;flex-wrap:wrap;
+ gap:16px;padding:20px;margin:25px 0;
+ background:#101e34;border:1px solid #29475d;
+ border-radius:15px
+}
+.portfolio-filters label{
+ display:grid;gap:6px;min-width:170px
+}
+.portfolio-filters select,.admin-field select{
+ padding:10px;max-width:100%;
+ background:#101e34;color:#eef5ff;
+ border:1px solid #38516c;border-radius:8px
+}
+@media(max-width:600px){
+ .portfolio-filters label{width:100%}
+ .portfolio-links a{flex:1;text-align:center}
+}
+
+
+/* BEGIN VALMIS HOME IDENTITY */
+
+body.vg-home .hero .portfolio-home-name {
+    display: block;
+    position: relative;
+    font-size: clamp(2.4rem, 4.2vw, 3.65rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    color: #eef5ff;
+    margin: 20px 0 14px;
+    text-transform: uppercase;
+}
+
+body.vg-home .hero .vg-hero-eyebrow-spaced {
+    margin-top: 12px;
+    margin-bottom: 16px;
+}
+
+body.vg-home .hero .portfolio-home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+body.vg-home .portfolio-home-actions .btn,
+body.vg-home .portfolio-home-actions .vg-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 21px;
+    border-radius: 9px;
+    font-weight: 700;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body.vg-home .portfolio-cv-button {
+    gap: 10px;
+    border: 1px solid #a67bff;
+    background: rgba(31, 24, 62, .65);
+    color: #eef5ff;
+    transition: background .2s, border-color .2s;
+}
+
+body.vg-home .portfolio-cv-button:hover {
+    background: rgba(92, 63, 155, .35);
+    border-color: #c4a8ff;
+}
+
+body.vg-home .vg-spotlight {
+    margin-top: 24px;
+    margin-bottom: 28px;
+}
+
+body.vg-home .vg-spotlight + .section.grid {
+    margin-top: 28px;
+}
+
+@media (max-width: 700px) {
+    body.vg-home .hero .portfolio-home-name {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+
+    body.vg-home .hero .portfolio-home-actions {
+        align-items: stretch;
+    }
+
+    body.vg-home .portfolio-home-actions a {
+        flex: 1 1 220px;
+        text-align: center;
+    }
+}
+
+/* END VALMIS HOME IDENTITY */

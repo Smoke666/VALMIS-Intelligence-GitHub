@@ -1,0 +1,7 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+
+exec /bin/python3 \
+    /opt/valmis/intelligence/service/service_manager.py \
+    ensure

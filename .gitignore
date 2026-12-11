@@ -1,0 +1,9 @@
+.env
+runtime/
+*.sqlite*
+*.db
+*.log
+*.pem
+*.key
+__pycache__/
+*.pyc
