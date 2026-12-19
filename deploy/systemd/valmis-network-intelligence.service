@@ -1,0 +1,39 @@
+[Unit]
+Description=VALMIS Network Intelligence - incremental ASUS collector
+Requires=valmis-network-intelligence-reader.socket
+After=valmis-network-intelligence-reader.socket rsyslog.service
+
+[Service]
+Type=oneshot
+User=valmis-network
+Group=valmis-network
+UMask=0077
+
+ExecStart=/usr/bin/python3 -I -S -B /opt/valmis-network-intelligence/receive-asus.py
+
+TimeoutStartSec=20min
+Nice=10
+CPUQuota=100%
+IOWeight=50
+MemoryMax=768M
+
+CapabilityBoundingSet=
+AmbientCapabilities=
+NoNewPrivileges=yes
+
+PrivateNetwork=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+
+ReadWritePaths=/var/lib/valmis-network-intelligence
+
+InaccessiblePaths=-/var/ossec
+InaccessiblePaths=-/var/log/remote
+InaccessiblePaths=-/etc/valmis-soc
+InaccessiblePaths=-/var/lib/valmis-soc

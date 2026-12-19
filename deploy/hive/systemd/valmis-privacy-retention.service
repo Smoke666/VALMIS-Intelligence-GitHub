@@ -1,0 +1,11 @@
+[Unit]
+Description=VALMIS Privacy Retention Engine
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/bin/bash /volume1/valmis-private/maintenance/privacy-retention/run-purge.sh
+PrivateTmp=true
+UMask=0077
+Nice=10
+TimeoutStartSec=300

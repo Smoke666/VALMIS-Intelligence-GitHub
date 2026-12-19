@@ -1,4 +1,24 @@
-# VALMIS Intelligence
+# VALMIS Intelligence & Threat Map
+
+[English](README.md)
+
+**2.0.0-rc.2 — candidat à la revue**
+
+Collecte réseau distribuée : syslog ASUS, lecteur à privilèges séparés, collecte incrémentale SQLite, GeoIP local, export public agrégé et export privé expérimental. La démonstration HTTP initiale reste inchangée. Les nouvelles sources Hive sont fournies pour référence uniquement.
+
+Voir [architecture et limites](docs/integration-review.md) et [journal des modifications](CHANGELOG.md).
+
+## Démonstration
+
+Découvrez le tableau de bord VALMIS Intelligence à travers un aperçu de la visualisation mondiale du trafic HTTP. La plateforme associe intelligence réseau, supervision HTTP et gestion manuelle des politiques IP via le Defense Proxy.
+
+![VALMIS Intelligence 2.0 — visualisation du trafic mondial](docs/media/valmis-demo-preview.gif)
+
+[Voir la miniature en pleine résolution](docs/media/valmis-demo-preview.png)
+
+*Aperçu enregistré sur une instance VALMIS déployée ; il ne constitue pas une validation de l’installation autonome.*
+
+## Démonstration initiale
 Tableau de bord HTTP auto-hébergé. Sources originales adaptées, schémas SQLite et démonstration synthétique. Les modules avancés sont conservés en texte de référence, non exécutables par défaut.
 
 ## Démonstration locale
@@ -9,3 +29,7 @@ Le collecteur snapshot accepte le format WebStation original séparé par des po
 
 ## Publication
 Candidat à la distribution, non validé pour production. Confirmer les licences et la provenance GeoJSON avant publication. Voir docs/review.md.
+
+
+## Sources actualisées
+Defense Proxy, moteurs Hive Intelligence et Policy, rétention, import Threat Map, exemples Nginx et schéma SQLite réseau sont inclus. Voir [revue de publication](docs/release-review.md). Déploiement non validé.

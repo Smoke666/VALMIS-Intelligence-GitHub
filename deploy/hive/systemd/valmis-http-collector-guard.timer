@@ -1,0 +1,11 @@
+[Unit]
+Description=VALMIS HTTP Collector Guard Timer
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=60s
+AccuracySec=5s
+Unit=valmis-http-collector-guard.service
+
+[Install]
+WantedBy=timers.target

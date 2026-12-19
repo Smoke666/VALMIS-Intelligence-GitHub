@@ -1,0 +1,10 @@
+[Unit]
+Description=VALMIS Threat Map - Hive cache synchronization
+
+[Timer]
+OnActiveSec=15s
+OnUnitInactiveSec=2min
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

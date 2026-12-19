@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "public_only": {
+      "type": "boolean"
+    },
+    "excluded_public_ips": {
+      "type": "array"
+    }
+  }
+}

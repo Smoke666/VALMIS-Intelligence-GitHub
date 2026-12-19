@@ -1,0 +1,6 @@
+Python 3.14.4
+ca-certificates | 20261130ubuntu0.26.04.1
+libmaxminddb0 | 1.12.2-1build2
+python3 | 3.14.3-0ubuntu2
+rsyslog | 8.2512.0-1ubuntu4.5
+rsyslog-gnutls | 8.2512.0-1ubuntu4.5

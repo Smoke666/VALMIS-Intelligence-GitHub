@@ -1,0 +1,11 @@
+[Unit]
+Description=VALMIS Daily Privacy Retention
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+Persistent=true
+AccuracySec=1min
+Unit=valmis-privacy-retention.service
+
+[Install]
+WantedBy=timers.target

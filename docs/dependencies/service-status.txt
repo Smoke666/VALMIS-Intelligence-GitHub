@@ -1,0 +1,7 @@
+valmis-network-intelligence-reader.socket : active
+valmis-network-intelligence.timer : active
+valmis-threatmap-export.timer : active
+valmis-threatmap-http.service : active
+valmis-threatmap-private-export.service : failed
+valmis-threatmap-private-export.timer : inactive
+valmis-threatmap-private-http.service : inactive

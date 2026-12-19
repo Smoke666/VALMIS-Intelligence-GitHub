@@ -1,0 +1,29 @@
+[Unit]
+Description=VALMIS Defense Reverse Proxy
+After=network.target
+
+[Service]
+Type=simple
+User=http
+Group=http
+WorkingDirectory=/volume1/valmis-defense-proxy/app
+ExecStart=/usr/local/bin/python3.9 /volume1/valmis-defense-proxy/app/proxy.py
+
+Environment=PYTHONPATH=/volume1/valmis-defense-proxy/venv/lib/python3.9/site-packages
+Environment=PYTHONNOUSERSITE=1
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=full
+ProtectHome=true
+CapabilityBoundingSet=
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

@@ -7,3 +7,12 @@ runtime/
 *.key
 __pycache__/
 *.pyc
+
+*.p12
+*.pfx
+*.mmdb
+*.csr
+*.srl
+token.sha256
+provisioning-token
+config.json

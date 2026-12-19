@@ -1,0 +1,40 @@
+# VALMIS - NGINX HARDENING
+# Contexte : server
+# Configuration personnalisee Web Station
+
+# Desactivation des methodes inutiles
+if ($request_method ~* "^(TRACE|TRACK)$") {
+    return 405;
+}
+
+# Protection des metadonnees Synology
+if ($uri ~* "(^|/)@eaDir(/|$)") {
+    return 403;
+}
+
+# Protection des fichiers caches
+# Exception pour ACME / Let's Encrypt
+if ($uri ~* "(^|/)\.(?!well-known(?:/|$))") {
+    return 403;
+}
+
+# Protection des fichiers sensibles
+if ($uri ~* "\.(bak|backup|old|orig|sql|sqlite|sqlite3|db|log|ini|conf|swp|dist|env|sh|py)([./-]|$)") {
+    return 403;
+}
+
+# Protection des repertoires non publics
+if ($uri ~* "^/(app|database|scripts|backups|secrets|private-site)(/|$)") {
+    return 403;
+}
+
+# Interdiction des scripts dans les uploads
+if ($uri ~* "^/assets/(projects/uploads|documents)/.*\.(php[0-9]*|phtml|phar|pht|phps|cgi|fcgi|pl|py|sh|shtml|asp|aspx|jsp)([./]|$)") {
+    return 403;
+}
+
+# Protection des manifestes applicatifs
+if ($uri ~* "(^|/)(composer\.(json|lock)|package(-lock)?\.json|yarn\.lock)$") {
+    return 403;
+}
+

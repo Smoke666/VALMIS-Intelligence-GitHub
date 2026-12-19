@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "properties": {
+    "profile": {
+      "type": "string"
+    },
+    "internet_interval": {
+      "type": "integer"
+    },
+    "physical_interval": {
+      "type": "integer"
+    },
+    "process_interval": {
+      "type": "integer"
+    },
+    "http_interval": {
+      "type": "integer"
+    },
+    "geoip_interval": {
+      "type": "integer"
+    },
+    "retention_days": {
+      "type": "integer"
+    },
+    "adaptive_performance": {
+      "type": "boolean"
+    },
+    "cpu_threshold": {
+      "type": "integer"
+    },
+    "memory_threshold": {
+      "type": "integer"
+    },
+    "network_interval": {
+      "type": "integer"
+    },
+    "behavior_interval": {
+      "type": "integer"
+    }
+  }
+}

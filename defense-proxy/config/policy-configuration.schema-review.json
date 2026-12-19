@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "properties": {
+    "scope": {
+      "type": "array"
+    },
+    "mode": {
+      "type": "string"
+    },
+    "enforcement": {
+      "type": "boolean"
+    },
+    "automatic_banning": {
+      "type": "boolean"
+    },
+    "client_identity_verified": {
+      "type": "boolean"
+    },
+    "require_administrator_approval": {
+      "type": "boolean"
+    },
+    "require_reason": {
+      "type": "boolean"
+    },
+    "protect_non_global_addresses": {
+      "type": "boolean"
+    },
+    "protected_networks": {
+      "type": "array"
+    },
+    "allowed_durations_seconds": {
+      "type": "array"
+    },
+    "permanent_requires_confirmation": {
+      "type": "boolean"
+    },
+    "nginx_reload_enabled": {
+      "type": "boolean"
+    },
+    "identity_scope": {
+      "type": "string"
+    }
+  }
+}

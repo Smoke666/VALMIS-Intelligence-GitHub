@@ -1,0 +1,12 @@
+# VALMIS DEFENSE MIME
+default_type text/html;
+
+
+# VALMIS IP POLICY ENFORCEMENT
+# Direct response validated with isolated nginx.
+
+if ($valmis_ip_denied = 1) {
+
+
+    return 403 "<!doctype html><html lang=\"fr\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex,nofollow\"><title>VALMIS | Access Restricted</title><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#172c49,#070c19 70%);color:#eef5ff;font:16px system-ui;padding:20px}main{width:min(700px,100%);background:#0c1527;border:1px solid #263957;border-radius:20px;padding:35px;text-align:center}header,footer{color:#20e4f6;letter-spacing:3px;font-size:12px}h1{color:#ff657d;font-size:clamp(24px,5vw,40px)}p{color:#a8b9d1;line-height:1.6}section{background:#111f39;border:1px solid #263957;border-radius:12px;padding:18px;margin:20px 0}svg{width:160px;margin-top:25px}</style><main><header>VALMIS / ACTIVE DEFENSE</header><svg viewBox=\"0 0 160 160\" fill=\"none\"><g stroke=\"#20e4f6\" opacity=\".2\"><circle cx=\"80\" cy=\"80\" r=\"75\"/><circle cx=\"80\" cy=\"80\" r=\"55\"/><circle cx=\"80\" cy=\"80\" r=\"35\"/></g><path d=\"M80 25L120 42V80Q120 115 80 140Q40 115 40 80V42Z\" stroke=\"#ff657d\" stroke-width=\"2\" fill=\"#111f39\"/><rect x=\"65\" y=\"70\" width=\"30\" height=\"28\" rx=\"4\" stroke=\"#ff657d\" stroke-width=\"3\"/><path d=\"M70 70V60A10 10 0 0 1 90 60V70\" stroke=\"#ff657d\" stroke-width=\"3\"/></svg><h1>403 - ACCESS RESTRICTED</h1><section><p>Accès restreint par la politique de sécurité.</p><p>Access restricted by the security policy.</p></section><p>Si cette restriction vous semble injustifiée, contactez votre administrateur.</p><p>If you believe this restriction is incorrect, contact your administrator.</p><footer>VALMIS SECURITY OPERATIONS</footer></main></html>";
+}

@@ -1,0 +1,16 @@
+[Unit]
+Description=VALMIS HTTP Automatic Classification
+After=valmis-defense-proxy.service
+
+[Service]
+Type=oneshot
+User=http
+Group=http
+ExecStart=/usr/local/bin/python3.9 -B /volume1/valmis-defense-proxy/app/http_classifier.py --apply
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+UMask=0027
+Nice=10
+TimeoutStartSec=120

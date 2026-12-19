@@ -1,4 +1,36 @@
-# VALMIS Intelligence
+# VALMIS Intelligence & Threat Map
+
+[Français](README.fr.md)
+
+**2.0.0-rc.2 — source review candidate**
+
+Distributed network intelligence and threat visualization: ASUS firewall syslog, privilege-separated reader, incremental SQLite collection, local GeoIP, public aggregate export and experimental private export. The original portable HTTP demo remains unchanged. New Hive sources are reference-only.
+
+```mermaid
+flowchart TD
+ A[ASUS firewall] --> B[rsyslog]
+ B --> C[Privileged read-only socket]
+ C --> D[Unprivileged collector / SQLite / GeoIP]
+ D --> E[Public aggregate export]
+ D -.-> F[Experimental private export]
+ E --> G[HTTP distribution]
+ G -. Missing pull worker .-> H[Hive gated public API]
+ F -.-> I[Private HTTPS service]
+```
+
+See [integration review](docs/integration-review.md) and [changelog](CHANGELOG.md).
+
+## Demonstration
+
+Explore the VALMIS Intelligence dashboard through a short preview of global HTTP traffic visualization. The platform combines network intelligence, HTTP monitoring and manually managed IP policies through the Defense Proxy.
+
+![VALMIS Intelligence 2.0 — global traffic visualization](docs/media/valmis-demo-preview.gif)
+
+[Open the full-size preview](docs/media/valmis-demo-preview.png)
+
+*Preview recorded on a deployed VALMIS instance; this does not demonstrate a validated standalone installation.*
+
+## Original portable demo
 Self-hosted HTTP security dashboard. Original PHP/JS/CSS and SQLite schemas, with a portable snapshot collector and synthetic demo. Advanced original modules are sanitized reference text, not runnable or enabled. No automated enforcement.
 
 ## Local demo
@@ -9,3 +41,7 @@ Requires Python 3 and PHP 8.4 with PDO SQLite. Run `python3 examples/demo.py`, t
 
 ## Status
 Source distribution candidate, not production-ready. Advanced modules and deployment integration are not validated. GeoJSON redistribution provenance and project license must be confirmed before public release. See docs/review.md. DB-IP attribution retained.
+
+
+## Updated source review
+Defense Proxy, deployed Hive intelligence/policy, privacy and pull worker, Nginx examples and network SQLite schema are included. See [release review](docs/release-review.md). Not production-ready.

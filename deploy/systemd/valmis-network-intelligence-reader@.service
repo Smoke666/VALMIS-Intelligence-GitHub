@@ -1,0 +1,32 @@
+[Unit]
+Description=VALMIS Network Intelligence - privileged read-only ASUS reader
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+ExecStart=/usr/bin/python3 -I -S -B /opt/valmis-network-intelligence/reader-socket.py
+StandardInput=socket
+StandardOutput=journal
+StandardError=journal
+UMask=0077
+TimeoutStartSec=45s
+
+CapabilityBoundingSet=CAP_DAC_READ_SEARCH
+NoNewPrivileges=yes
+PrivateNetwork=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_UNIX
+
+InaccessiblePaths=-/var/ossec
+InaccessiblePaths=-/var/log/remote/hive
+InaccessiblePaths=-/etc/valmis-soc
+InaccessiblePaths=-/var/lib/valmis-soc
+InaccessiblePaths=-/var/lib/valmis-network-intelligence

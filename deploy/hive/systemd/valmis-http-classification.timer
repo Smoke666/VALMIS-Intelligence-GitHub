@@ -1,0 +1,11 @@
+[Unit]
+Description=VALMIS HTTP Classification every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=5min
+AccuracySec=30s
+Unit=valmis-http-classification.service
+
+[Install]
+WantedBy=timers.target

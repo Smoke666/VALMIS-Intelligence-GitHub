@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "source": "router-syslog",
+  "database": "/var/lib/valmis-network-intelligence/network.sqlite",
+  "wan_interfaces": [],
+  "lan_interfaces": [],
+  "interfaces_verified": false,
+  "retention_days": 30,
+  "publication_enabled": false,
+  "geoip_enabled": false,
+  "external_network_enabled": false
+}

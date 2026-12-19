@@ -1,0 +1,8 @@
+/* Styles externalises de admin/geoip.php */
+body{margin:0;padding:24px;background:#101622;color:#e9effa;font-family:system-ui,sans-serif}
+main{max-width:1200px;margin:auto}a{color:#9ac7ff}.panel{background:#1c2635;border:1px solid #344458;border-radius:12px;padding:18px;margin:18px 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap}.controls input{flex:1;min-width:200px}.controls input,.controls button{padding:11px;border-radius:6px}
+#map{height:400px;border-radius:10px}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.fact{background:#111b29;padding:12px;border-radius:8px;overflow-wrap:anywhere}.fact span{display:block;color:#aebcd0;font-size:.85rem}
+table{width:100%;border-collapse:collapse}th,td{padding:9px;border-bottom:1px solid #344458;text-align:left;overflow-wrap:anywhere}
+#error{color:#ff9e9e}button{cursor:pointer}button:disabled{opacity:.6}

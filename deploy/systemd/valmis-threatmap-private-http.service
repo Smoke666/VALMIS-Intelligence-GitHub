@@ -1,0 +1,25 @@
+[Unit]
+Description=VALMIS Threatmap Private HTTPS API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=valmis-map-admin-http
+Group=valmis-map-private
+ExecStart=/usr/bin/python3 -I -B /opt/valmis-network-intelligence/threatmap-private-http.py
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+RestrictAddressFamilies=AF_INET AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=10.77.0.25/32
+IPAddressAllow=10.77.0.101/32
+
+[Install]
+WantedBy=multi-user.target

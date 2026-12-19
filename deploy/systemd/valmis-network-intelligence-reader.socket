@@ -1,0 +1,14 @@
+[Unit]
+Description=VALMIS Network Intelligence - private ASUS reader socket
+
+[Socket]
+ListenStream=/run/valmis-network-intelligence-reader.sock
+Accept=yes
+SocketUser=root
+SocketGroup=valmis-network
+SocketMode=0660
+RemoveOnStop=yes
+MaxConnections=4
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer"
+    },
+    "source": {
+      "type": "string"
+    },
+    "database": {
+      "type": "string"
+    },
+    "wan_interfaces": {
+      "type": "array"
+    },
+    "lan_interfaces": {
+      "type": "array"
+    },
+    "interfaces_verified": {
+      "type": "boolean"
+    },
+    "retention_days": {
+      "type": "integer"
+    },
+    "publication_enabled": {
+      "type": "boolean"
+    },
+    "geoip_enabled": {
+      "type": "boolean"
+    },
+    "external_network_enabled": {
+      "type": "boolean"
+    }
+  }
+}

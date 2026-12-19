@@ -1,0 +1,1371 @@
+.vi-main {
+    min-width: 0;
+    color: #eef5ff;
+    scroll-behavior: smooth;
+}
+.vi-main * { box-sizing: border-box; }
+.vi-main h1 {
+    color: #42e8d4;
+    font-size: clamp(24px,3vw,36px);
+    margin: 8px 0;
+}
+.vi-main h2 {
+    color: #eef5ff;
+    font-size: 17px;
+    margin: 0 0 12px;
+}
+.vi-main p {
+    color: #a8b9d1;
+    font-size: 13px;
+}
+.vi-eyebrow {
+    color: #42e8d4 !important;
+    font-size: 11px !important;
+    letter-spacing: .16em;
+}
+.vi-header,.vi-section-head,.vi-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.vi-header { margin-bottom: 20px; }
+.vi-live {
+    border: 1px solid #31566b;
+    color: #42e8d4;
+    background: #102b32;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 12px;
+}
+.vi-panel {
+    background: linear-gradient(145deg,#142031,#101a2b);
+    border: 1px solid #293d51;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 15px;
+    min-width: 0;
+}
+.vi-kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.vi-kpi { margin: 0; }
+.vi-kpi span {
+    color: #a8b9d1;
+    font-size: 12px;
+}
+.vi-kpi strong {
+    display: block;
+    font-size: 29px;
+    color: #42e8d4;
+    margin-top: 6px;
+    font-variant-numeric: tabular-nums;
+}
+.vi-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+    gap: 12px;
+}
+.vi-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12px;
+    color: #a8b9d1;
+}
+.vi-main input,.vi-main select,.vi-main button {
+    background: #1b2b40;
+    color: #eef5ff;
+    border: 1px solid #385064;
+    border-radius: 5px;
+    padding: 9px;
+    font-size: 13px;
+    min-width: 0;
+}
+.vi-main button { cursor: pointer; }
+.vi-main button:hover { border-color: #42e8d4; }
+.vi-main .vi-link {
+    color: #42e8d4;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    text-align: left;
+}
+.vi-main .vi-check {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.vi-filters .vi-actions { grid-column: 1/-1; }
+.vi-map-wrap {
+    position: relative;
+    border: 1px solid #203447;
+    border-radius: 8px;
+    overflow: hidden;
+}
+#vi-map {
+    width: 100%;
+    height: clamp(340px,43vw,620px);
+    display: block;
+    cursor: grab;
+    touch-action: none;
+}
+#vi-map:active { cursor: grabbing; }
+#vi-map-info {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    background: #101a2be8;
+    color: #eef5ff;
+    padding: 10px;
+    font-size: 12px;
+    pointer-events: none;
+}
+#vi-timeline {
+    display: block;
+    width: 100%;
+    height: 230px;
+}
+#vi-timeline-info { font-size: 12px; color: #a8b9d1; }
+.vi-legend {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin: 12px 0;
+    font-size: 12px;
+}
+.vi-cyan { color: #42e8d4; }
+.vi-orange { color: #ffad42; }
+.vi-red { color: #ff596b; }
+.vi-muted { font-size: 11px !important; }
+.vi-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 15px;
+}
+.vi-rank { margin: 12px 0; }
+.vi-rank-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+}
+.vi-rank small { color: #a8b9d1; }
+.vi-rank progress {
+    display: block;
+    width: 100%;
+    height: 7px;
+    margin: 6px 0;
+    border: 0;
+    background: #263749;
+    accent-color: #42e8d4;
+}
+.vi-rank progress::-webkit-progress-bar {
+    background: #263749;
+    border-radius: 5px;
+}
+.vi-rank progress::-webkit-progress-value {
+    background: #22b8cf;
+    border-radius: 5px;
+}
+.vi-scroll {
+    overflow: auto;
+    max-height: 580px;
+}
+.vi-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+.vi-panel th,.vi-panel td {
+    padding: 11px 9px;
+    border-bottom: 1px solid #293d51;
+    text-align: left;
+    white-space: nowrap;
+}
+.vi-panel th {
+    position: sticky;
+    top: 0;
+    background: #1b2b40;
+    color: #a8b9d1;
+}
+.vi-panel tr:hover td { background: #1b2b40; }
+.vi-health {
+    display: grid;
+    gap: 12px;
+    font-size: 13px;
+}
+.vi-health div {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #293d51;
+}
+.vi-health strong { color: #42e8d4; }
+@media(max-width:850px) {
+    .vi-grid { grid-template-columns: 1fr; }
+    .vi-panel { padding: 12px; }
+}
+
+
+/* VALMIS_SOC_VISUAL_ENGINE */
+
+.vs-console {
+    min-width: 0;
+    color: #eef5ff;
+    margin-bottom: 18px;
+}
+
+.vs-console-header,
+.vs-investigation-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.vs-eyebrow {
+    font-size: 10px;
+    letter-spacing: .16em;
+    color: #42e8d4;
+}
+
+.vs-console-header h2 {
+    margin: 6px 0;
+    font-size: 20px;
+}
+
+.vs-toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.vs-toolbar label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+}
+
+.vs-workspace {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 320px;
+    gap: 12px;
+    align-items: stretch;
+    margin-bottom: 12px;
+}
+
+.vs-workspace #map {
+    margin: 0;
+    min-width: 0;
+}
+
+.vs-workspace #vi-map {
+    height: clamp(350px,37vw,590px);
+}
+
+.vs-stream {
+    background: #0b1420;
+    border: 1px solid #284353;
+    border-radius: 9px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.vs-stream-header {
+    padding: 14px;
+    border-bottom: 1px solid #284353;
+}
+
+.vs-stream-header h2 {
+    margin: 6px 0;
+}
+
+.vs-stream-header input,
+.vs-stream-header select {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.vs-stream-list {
+    flex: 1;
+    min-height: 0;
+    max-height: 490px;
+    overflow: auto;
+    scrollbar-color: #31566b #0b1420;
+}
+
+.vs-event {
+    padding: 13px;
+    border-bottom: 1px solid #213344;
+    border-left: 2px solid #2ce89b;
+}
+
+.vs-event:hover {
+    background: #142536;
+}
+
+.vs-event-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.vs-event-header button {
+    overflow-wrap: anywhere;
+    font-family: monospace;
+}
+
+.vs-status {
+    color: #2ce89b;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.vs-event[data-status^="4"] {
+    border-left-color: #e8c547;
+}
+
+.vs-event[data-status^="4"] .vs-status {
+    color: #e8c547;
+}
+
+.vs-event[data-status="403"] {
+    border-left-color: #ff4964;
+}
+
+.vs-event[data-status="403"] .vs-status {
+    color: #ff4964;
+}
+
+.vs-event[data-status="429"] {
+    border-left-color: #ff9f43;
+}
+
+.vs-event[data-status="429"] .vs-status {
+    color: #ff9f43;
+}
+
+.vs-event[data-status^="5"] {
+    border-left-color: #bb86fc;
+}
+
+.vs-event[data-status^="5"] .vs-status {
+    color: #bb86fc;
+}
+
+.vs-event-meta {
+    color: #91a8bf;
+    font-size: 10px;
+    margin: 7px 0;
+}
+
+.vs-event-path {
+    color: #c8d8e8;
+    font-family: monospace;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.vs-stream-footer {
+    padding: 12px;
+    border-top: 1px solid #284353;
+}
+
+.vs-stream-footer span {
+    display: block;
+    margin-top: 8px;
+    font-size: 10px;
+    color: #91a8bf;
+}
+
+.vs-investigation {
+    background: #101b2a;
+    border: 1px solid #284353;
+    border-radius: 9px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.vs-tag {
+    border: 1px solid #31566b;
+    border-radius: 4px;
+    color: #42e8d4;
+    font-size: 11px;
+    padding: 6px 9px;
+}
+
+#vs-profile {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 10px;
+    font-size: 12px;
+}
+
+.vs-profile-field {
+    background: #0c1522;
+    border: 1px solid #213344;
+    border-radius: 5px;
+    padding: 10px;
+    min-width: 0;
+}
+
+.vs-profile-field small {
+    display: block;
+    color: #91a8bf;
+    margin-bottom: 6px;
+}
+
+.vs-profile-field strong {
+    color: #42e8d4;
+    overflow-wrap: anywhere;
+}
+
+.vs-policy {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.vs-policy button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+.vs-policy small {
+    color: #91a8bf;
+}
+
+.vs-green {
+    color: #2ce89b;
+}
+
+.vi-filters .vi-actions {
+    justify-content: flex-start;
+}
+
+.vi-filters .vi-actions .vi-check {
+    margin-left: auto;
+}
+
+#vi-visual-console:fullscreen {
+    background: #080f1c;
+    padding: 20px;
+    overflow: auto;
+    color: #eef5ff;
+}
+
+#vi-visual-console:fullscreen #vi-map {
+    height: 65vh;
+}
+
+#vi-visual-console:fullscreen .vs-stream-list {
+    max-height: 65vh;
+}
+
+@media(max-width:1100px) {
+    .vs-workspace {
+        grid-template-columns: minmax(0,1fr) 260px;
+    }
+}
+
+@media(max-width:800px) {
+    .vs-workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .vs-stream-list {
+        max-height: 360px;
+    }
+}
+
+
+/* BEGIN VALMIS_SOC_INVESTIGATION_PANEL */
+
+.vs-workspace {
+    grid-template-columns: minmax(0, 1fr) 390px;
+    align-items: start;
+}
+
+.vs-stream {
+    min-width: 0;
+    max-height: 920px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #28415b #0a1422;
+}
+
+#vs-investigation-dock {
+    margin-bottom: 12px;
+}
+
+#vs-investigation-dock .vs-investigation {
+    margin: 0;
+    padding: 12px;
+    min-width: 0;
+    background: #0c1728;
+    border: 1px solid #263d55;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#vs-investigation-dock .vs-policy {
+    order: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+#vs-investigation-dock .vs-investigation-header {
+    order: 0;
+}
+
+#vs-investigation-dock #vs-profile {
+    order: 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+#vs-investigation-dock .vs-policy button {
+    flex: 1 1 42%;
+    font-size: 11px;
+    padding: 7px;
+}
+
+.vs-http-detail {
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #0c1728;
+    border: 1px solid #263d55;
+    border-radius: 12px;
+}
+
+.vs-http-detail h3 {
+    color: #22d3ee;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 0 0 10px;
+}
+
+#vs-http-detail-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 0;
+    font-size: 12px;
+}
+
+.vs-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    color: #a8b9d1;
+}
+
+.vs-detail-row strong {
+    color: #eef5ff;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.vs-detail-indicator {
+    color: #fbbf24;
+    background: #302719;
+    border: 1px solid #58451e;
+    padding: 4px 7px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.vs-stream-list {
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+@media (min-width: 1600px) {
+    .vs-workspace {
+        grid-template-columns: minmax(0, 1fr) 440px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .vs-workspace {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .vs-stream {
+        max-height: none;
+    }
+}
+
+/* END VALMIS_SOC_INVESTIGATION_PANEL */
+
+
+/* BEGIN VALMIS_SOC_THREE_COLUMNS */
+
+.vs-workspace.vs-three-columns {
+    display: grid;
+    grid-template-columns:
+        minmax(250px, 20fr)
+        minmax(0, 55fr)
+        minmax(300px, 25fr);
+    gap: 12px;
+    align-items: stretch;
+}
+
+.vs-three-columns > #map {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.vs-three-columns > .vs-stream {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+    height: clamp(540px, 44vw, 760px);
+    max-height: none;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.vs-three-columns #vs-stream-list {
+    flex: 1 1 0;
+    min-height: 180px;
+    max-height: none;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #28415b #0a1422;
+}
+
+.vs-right-column {
+    grid-column: 3;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+    height: clamp(540px, 44vw, 760px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    scrollbar-color: #28415b #0a1422;
+}
+
+.vs-right-column > * {
+    flex-shrink: 0;
+}
+
+.vs-right-column .vs-investigation {
+    margin: 0;
+    padding: 12px;
+    min-width: 0;
+    background: #0c1728;
+    border: 1px solid #263d55;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vs-right-column .vs-investigation-header {
+    order: 0;
+}
+
+.vs-right-column .vs-policy {
+    order: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.vs-right-column .vs-policy button {
+    flex: 1 1 42%;
+    padding: 8px;
+    font-size: 11px;
+}
+
+.vs-right-column #vs-profile {
+    order: 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.vs-right-column .vs-http-detail {
+    margin: 0;
+}
+
+.vs-three-columns #map .vi-map-wrap {
+    height: clamp(420px, 36vw, 640px);
+}
+
+.vs-three-columns #vs-stream-list,
+.vs-right-column {
+    overscroll-behavior: contain;
+}
+
+@media (max-width: 1400px) {
+    .vs-workspace.vs-three-columns {
+        grid-template-columns:
+            minmax(220px, 22fr)
+            minmax(0, 50fr)
+            minmax(260px, 28fr);
+    }
+}
+
+@media (max-width: 1100px) {
+    .vs-workspace.vs-three-columns {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .vs-three-columns > #map {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .vs-three-columns > .vs-stream {
+        grid-column: 1;
+        grid-row: 2;
+        height: 600px;
+    }
+
+    .vs-right-column {
+        grid-column: 2;
+        grid-row: 2;
+        height: 600px;
+    }
+}
+
+@media (max-width: 700px) {
+    .vs-workspace.vs-three-columns {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .vs-three-columns > #map {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .vs-three-columns > .vs-stream {
+        grid-column: 1;
+        grid-row: 2;
+        height: 500px;
+    }
+
+    .vs-right-column {
+        grid-column: 1;
+        grid-row: 3;
+        height: auto;
+        max-height: none;
+    }
+}
+
+/* END VALMIS_SOC_THREE_COLUMNS */
+
+
+/* BEGIN VALMIS_SOC_TACTICAL_CENTER */
+
+.vt-controls {
+    display: flex;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.vt-controls button,
+.vt-panel select {
+    background: #14263a;
+    border: 1px solid #28465c;
+    border-radius: 6px;
+    color: #dceaf5;
+    padding: 6px 10px;
+    font-size: 11px;
+}
+
+.vt-map-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(140px, 1fr)
+        minmax(0, 3.5fr)
+        minmax(140px, 1fr);
+    gap: 8px;
+    align-items: stretch;
+    min-width: 0;
+}
+
+.vt-map-layout.vt-no-radar {
+    grid-template-columns:
+        minmax(0,1fr) minmax(140px, 22%);
+}
+
+.vt-map-layout.vt-no-timeline {
+    grid-template-columns:
+        minmax(140px,22%) minmax(0,1fr);
+}
+
+.vt-map-layout.vt-no-radar.vt-no-timeline {
+    grid-template-columns: minmax(0,1fr);
+}
+
+.vt-map-layout [hidden] {
+    display: none !important;
+}
+
+.vt-panel {
+    min-width: 0;
+    background: #091521;
+    border: 1px solid #263d55;
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow: hidden;
+}
+
+.vt-panel h3,
+.vt-ranking-panel h3 {
+    color: #22d3ee;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin: 0 0 5px;
+}
+
+.vt-panel small {
+    color: #91a6ba;
+    font-size: 10px;
+    overflow-wrap: anywhere;
+}
+
+#vt-radar {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    cursor: crosshair;
+}
+
+.vt-ip-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 8px;
+    background: #111f31;
+    border-radius: 6px;
+    color: #a8b9d1;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.vt-ip-detail strong {
+    color: #22d3ee;
+}
+
+#vt-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    max-height: 340px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.vt-time-row {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    background: #101e2d;
+    border: 0;
+    border-radius: 4px;
+    color: #a8b9d1;
+    padding: 5px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.vt-time-label {
+    font-size: 9px;
+}
+
+.vt-time-row strong {
+    font-size: 10px;
+    color: #eef5ff;
+}
+
+.vt-time-track {
+    height: 6px;
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    background: #17283b;
+    border-radius: 2px;
+}
+
+.vt-ranking-panel {
+    background: #091521;
+    border: 1px solid #263d55;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+#vt-ranking {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 4px 10px;
+    max-height: 210px;
+    overflow-y: auto;
+}
+
+.vt-rank-row {
+    display: grid;
+    grid-template-columns: minmax(0,1.3fr) 1fr auto;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background: #101d2d;
+    color: #a8b9d1;
+    padding: 6px;
+    font-size: 10px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.vt-rank-ip {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vt-rank-row:hover,
+.vt-rank-row.vt-selected {
+    border-color: #22d3ee;
+    background: #173144;
+}
+
+.vt-track {
+    display: block;
+    height: 7px;
+    background: #1b2b3c;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.vt-bar {
+    display: block;
+    height: 100%;
+    border-radius: 3px;
+}
+
+.vs-three-columns #map .vt-map-layout .vi-map-wrap {
+    height: clamp(300px,25vw,440px);
+    min-width: 0;
+    margin: 0;
+}
+
+@media (max-width: 1700px) {
+    .vt-map-layout {
+        grid-template-columns:
+            minmax(0,1fr) minmax(0,1fr);
+    }
+
+    .vt-map-layout > .vi-map-wrap {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    #vt-radar-panel,
+    #vt-time-panel {
+        grid-row: 2;
+    }
+
+    #vt-radar {
+        max-width: 190px;
+        align-self: center;
+    }
+
+    #vt-timeline {
+        max-height: 240px;
+    }
+
+    .vt-map-layout.vt-no-radar,
+    .vt-map-layout.vt-no-timeline {
+        grid-template-columns: minmax(0,1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    #vt-ranking {
+        grid-template-columns: minmax(0,1fr);
+    }
+
+    .vt-map-layout {
+        grid-template-columns: minmax(0,1fr);
+    }
+
+    #vt-radar-panel,
+    #vt-time-panel {
+        grid-row: auto;
+    }
+}
+
+/* END VALMIS_SOC_TACTICAL_CENTER */
+
+/* VALMIS_SOC_INTERACTION */
+
+.vs-workspace {
+    align-items: start;
+    overflow: visible;
+}
+
+#vs-investigation,
+#vs-investigation-dock,
+.vs-http-detail {
+    max-height: none !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.vs-workspace > * {
+    min-width: 0;
+    min-height: 0;
+}
+
+.vs-stream-list {
+    max-height: 620px;
+    overflow-y: auto;
+    overscroll-behavior-y: auto;
+}
+
+#timeline {
+    display: block !important;
+    visibility: visible !important;
+    max-height: none !important;
+}
+
+#vi-timeline {
+    display: block !important;
+    width: 100%;
+    min-height: 220px;
+    cursor: pointer;
+}
+
+#vs-active-period {
+    color: #22d3ee;
+    font-size: .85rem;
+}
+
+.vs-detail-row strong {
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+
+.vs-event > button {
+    margin-top: 6px;
+}
+
+#vi-visual-console:fullscreen {
+    overflow-y: auto !important;
+}
+
+
+/* VALMIS_SOC_UNIFIED_WORKSPACE */
+
+html {
+    overflow-y: auto !important;
+}
+
+body {
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: visible !important;
+}
+
+.admin-shell,
+.admin-main,
+#vi-visual-console,
+.vs-workspace {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.vs-workspace {
+    align-items: start !important;
+}
+
+.vs-workspace > * {
+    min-width: 0;
+    min-height: 0;
+}
+
+#vs-investigation,
+#vs-investigation-dock,
+#vs-profile,
+.vs-investigation,
+.vs-http-detail {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    position: static !important;
+}
+
+#vs-stream-list {
+    overflow-y: auto !important;
+    max-height: 680px !important;
+    overscroll-behavior-y: auto;
+}
+
+/* Radar + carte uniquement */
+
+#vt-map-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(155px,22%)
+        minmax(0,1fr) !important;
+    gap: 8px;
+    align-items: stretch;
+}
+
+#vt-map-layout.vt-no-radar {
+    grid-template-columns:
+        minmax(0,1fr) !important;
+}
+
+#vt-map-layout > .vi-map-wrap {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    min-width: 0;
+    width: 100%;
+    height: clamp(320px,29vw,530px) !important;
+}
+
+#vt-radar-panel {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    justify-content: flex-start;
+}
+
+#vt-radar {
+    width: 100%;
+    max-width: 280px;
+    align-self: center;
+}
+
+/* Timeline horizontale */
+
+#vt-time-panel {
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+#vt-timeline {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 3px;
+    height: 190px;
+    max-height: none !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 6px;
+}
+
+#vt-timeline .vt-time-row {
+    flex: 1 0 42px;
+    min-width: 42px;
+    max-width: 95px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+    padding: 5px 3px;
+    border: 1px solid #253b4f;
+    background: #101e2d;
+}
+
+#vt-timeline .vt-time-row:hover,
+#vt-timeline .vt-time-row:focus {
+    border-color: #22d3ee;
+    background: #18384b;
+}
+
+#vt-timeline .vt-time-track {
+    display: flex;
+    flex-direction: column-reverse;
+    height: 115px;
+    min-height: 115px;
+    width: 80%;
+    background: #091521;
+    overflow: hidden;
+}
+
+#vt-timeline .vt-time-track > span {
+    display: block;
+    flex-shrink: 0;
+}
+
+#vt-timeline .vt-time-label {
+    text-align: center;
+    white-space: normal;
+    font-size: 9px;
+}
+
+#vt-timeline .vt-time-row strong {
+    color: #eef5ff;
+    font-size: 10px;
+}
+
+.vt-timeline-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 10px;
+    color: #a8b9d1;
+}
+
+.vt-timeline-legend > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.vt-timeline-legend i {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+}
+
+/* Respect des panneaux masques */
+
+#vt-radar-panel[hidden],
+#vt-time-panel[hidden] {
+    display: none !important;
+}
+
+/* Graphique historique */
+
+#timeline {
+    display: block !important;
+    visibility: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+#vi-timeline {
+    display: block !important;
+    width: 100%;
+    min-height: 220px;
+}
+
+#vi-visual-console:fullscreen {
+    overflow-y: auto !important;
+    height: 100% !important;
+}
+
+@media (max-width: 1000px) {
+    #vt-map-layout {
+        grid-template-columns:
+            minmax(0,1fr) !important;
+    }
+
+    #vt-radar {
+        max-width: 200px;
+    }
+}
+
+
+
+/* VALMIS_ADAPTIVE_WORKSPACE */
+
+#vs-right-column {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    min-width: 0 !important;
+    overflow: visible !important;
+    align-self: start !important;
+}
+
+#vs-right-column[hidden] {
+    display: none !important;
+}
+
+.vs-workspace.va-no-selection {
+    grid-template-columns:
+        minmax(230px, 22%)
+        minmax(0, 1fr) !important;
+}
+
+#vs-right-column #vs-investigation,
+#vs-right-column .vs-http-detail,
+#vs-right-column #vs-profile {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+.va-close-investigation {
+    display: block;
+    margin: 0 0 10px auto;
+    padding: 8px 12px;
+    color: #22d3ee;
+    background: #142538;
+    border: 1px solid #285064;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.va-close-investigation:hover {
+    background: #214456;
+}
+
+@media (max-width: 1000px) {
+    .vs-workspace.va-no-selection {
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+    }
+}
+
+
+
+/* VALMIS_DEFENSE_BUTTON_VISIBILITY */
+.vs-policy button[data-defense][hidden] {
+    display: none !important;
+}

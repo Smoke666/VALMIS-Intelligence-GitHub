@@ -1,0 +1,16 @@
+[Unit]
+Description=VALMIS HTTP Collector Guard
+After=local-fs.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+ExecStart=/usr/local/bin/python3.9 -B /volume1/valmis-private/maintenance/collector-guard/guard.py
+UMask=0077
+Nice=10
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+TimeoutStartSec=45

@@ -1,0 +1,16 @@
+Filename: maxmind-db.jar
+Size: 39474
+SHA256: 3863027252a17d9e0f8a051b1fab06a6a4505c3faa66a1b5c358e301e3569547
+
+META-INF/maven/com.maxmind.db/maxmind-db/pom.properties
+groupId=com.maxmind.db
+artifactId=maxmind-db
+version=3.2.0
+
+
+Manifest:
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.4.0
+Build-Jdk-Spec: 17
+
+

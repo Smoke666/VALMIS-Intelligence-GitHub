@@ -1,0 +1,18 @@
+[Unit]
+Description=VALMIS Threatmap Private Export
+
+[Service]
+Type=oneshot
+User=valmis-network
+Group=valmis-network
+ExecStart=/usr/bin/python3 -I -B /opt/valmis-network-intelligence/export-private.py
+UMask=0027
+Nice=10
+TimeoutStartSec=180
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+PrivateTmp=yes
+PrivateNetwork=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/valmis-threatmap-private

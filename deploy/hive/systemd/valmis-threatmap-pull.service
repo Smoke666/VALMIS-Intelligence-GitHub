@@ -1,0 +1,19 @@
+[Unit]
+Description=VALMIS Threat Map - Wazuhzilla HTTP synchronization
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+Group=http
+UMask=0027
+
+ExecStart=/bin/python3 -I -B /volume1/valmis-private/maintenance/threatmap-pull/pull-threatmap.py
+
+TimeoutStartSec=25s
+Nice=10
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/volume1/hive-web-runtime/valmis/threatmap/next

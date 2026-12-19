@@ -1,0 +1,20 @@
+[Unit]
+Description=VALMIS Intelligence Scheduler
+After=network.target
+RequiresMountsFor=/volume1/hive-web-maintenance /volume1/hive-web-private /volume1/hive-web-runtime
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/volume1/hive-web-maintenance/intelligence/scheduler
+ExecStart=/bin/python3 -B /volume1/hive-web-maintenance/intelligence/scheduler/intelligence_scheduler.py
+Restart=on-failure
+RestartSec=10
+KillSignal=SIGTERM
+TimeoutStopSec=120
+UMask=0027
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+[Install]
+WantedBy=multi-user.target
